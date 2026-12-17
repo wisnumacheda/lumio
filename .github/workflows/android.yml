@@ -1,19 +1,9 @@
 name: Build Android APK
 
+# Manual saja: APK Lumio dibangun lokal karena keystore signing tidak
+# disimpan di GitHub. Trigger push otomatis hanya menghasilkan run
+# gagal dan email spam setiap payload rilis.
 on:
-  push:
-    tags:
-      - 'v*'
-    branches:
-      - main
-    paths-ignore:
-      - '**.md'
-      - 'frontend/**'
-      - 'tools/**'
-      - 'launcher/**'
-      - 'linux/**'
-      - 'tests/**'
-      - 'LICENSE'
   workflow_dispatch:
 
 jobs:
